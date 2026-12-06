@@ -1,13 +1,13 @@
 """Contest entry for "One Line, One Excuse".
 
 One sentence excusing a game studio's latest delay, in a single breath:
-dragons, emotional damages, and a final boss who keeps winning.
-Writes the entry line to /output/entry.txt (UTF-8, newline-terminated).
+speedrunners beat it in nine minutes and reviewed the final boss as a tutorial.
+Writes the entry line to /output/entry.txt (UTF-8, ending with a newline).
 """
 
 import os
 
-LINE = "We're delaying the launch because the dragons unionised, the physics engine filed for emotional damages, and the final boss keeps winning the playtests."
+LINE = "We're delaying launch because the speedrunners who got early copies beat the game in nine minutes and left a note on the final boss's door saying 'nice tutorial.'"
 OUTPUT_PATH = "/output/entry.txt"
 
 
